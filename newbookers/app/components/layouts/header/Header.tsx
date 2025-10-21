@@ -71,6 +71,12 @@ function Header() {
           >
             実務で役立つ本
           </Link>
+          <Link
+            href="/logo-generator"
+            className="cursor-pointer hover:text-gray-500"
+          >
+            AIロゴ生成
+          </Link>
         </ul>
       </div>
     </>
